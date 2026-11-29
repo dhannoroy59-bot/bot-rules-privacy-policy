@@ -1,54 +1,55 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <link rel="stylesheet" href="style.css">
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bot Privacy Policy & Rules</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080b16">
+<title>DR Sell Bot | Privacy & User Rules</title>
+<link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
-    <header>
-        <h1>Bot Privacy Policy</h1>
-        <p>Privacy Policy & User Rules</p>
-    </header>
-
-    <nav>
-        <a href="#privacy">Privacy Policy</a>
-        <a href="#terms">Terms & Conditions</a>
-        <a href="#rules">User Rules</a>
-        <a href="#security">Security</a>
-    </nav>
-
-    <main>
-
-        <section id="privacy">
-            <h2>Privacy Policy</h2>
-            <p>Our privacy policy will be explained here.</p>
-        </section>
-
-        <section id="terms">
-            <h2>Terms & Conditions</h2>
-            <p>Our terms and conditions will be explained here.</p>
-        </section>
-
-        <section id="rules">
-            <h2>User Rules</h2>
-            <p>Our user rules will be explained here.</p>
-        </section>
-
-        <section id="security">
-            <h2>Security & Data Protection</h2>
-            <p>Our security practices will be explained here.</p>
-        </section>
-
-    </main>
-
-    <footer>
-        <p>© 2026 Bot. All rights reserved.</p>
-    </footer>
-
-</body>
-</html>
+<header class="hero">
+  <div class="brand"><b>DR</b> DR SELL BOT <span>POLICY CENTER</span></div>
+  <div class="hero-copy"><small>TRANSPARENCY · USER INFORMATION</small><h1>Privacy <i>&</i><br>Platform Rules</h1>
+  <p>Understand what information the bot handles, how its features work, and the rules users should follow.</p>
+  <label>Last updated: <strong>[ADD DATE]</strong> · Draft for review</label></div>
+</header>
+<nav><a href="#privacy">Privacy</a><a href="#data">Data collected</a><a href="#use">Data use</a><a href="#transactions">Transactions</a><a href="#rules">User rules</a><a href="#support">Support</a></nav>
+<main>
+<div class="notice"><b>!</b><div><strong>Important draft notice</strong><p>This page is based on the supplied <code>handlers.py</code>. Complete operator/contact details and verify the full system, database, hosting and applicable legal requirements before publishing it as the official policy.</p></div></div>
+<section><small>01 / OVERVIEW</small><h2>About this policy</h2>
+<p>This notice describes information and features visible in the current DR Sell Bot handler code: Telegram profile, order history, wallet, withdrawal requests, referrals, support tickets, reviews and administrator activity.</p>
+<p><b>Operator:</b> [ADD LEGAL NAME / BUSINESS NAME]<br><b>Official contact:</b> [ADD SUPPORT CONTACT]<br><b>Effective date:</b> [ADD DATE]</p></section>
+<section id="privacy"><small>02 / PRIVACY</small><h2>Privacy Policy</h2>
+<p>When a person starts or uses the bot, it creates or accesses a user record linked to that person's Telegram account. Information may also be added when the person places an order, requests a withdrawal, contacts support, uses referrals or submits a review.</p>
+<p>Do not send passwords, one-time codes, private keys, seed phrases or other account credentials to the bot or anyone claiming to be support.</p></section>
+<section id="data"><small>03 / INFORMATION</small><h2>Information the bot handles</h2>
+<div class="grid">
+<article><b>◈ Telegram profile</b><p>Telegram user ID, username, display/full name and join timestamp.</p></article>
+<article><b>▤ Orders & transactions</b><p>Order ID, USDT amount, exchange rate, BDT amounts, network, wallet/address details, transaction ID or proof, payout method/details, status and timestamps.</p></article>
+<article><b>৳ Wallet & withdrawals</b><p>Wallet balance, referral bonus, withdrawal amount, selected method, payout number/address, request status and timestamps.</p></article>
+<article><b>▧ Uploads & support</b><p>Support descriptions and chat history, plus photo, video or document file references. QR/payment images may also be attached to records.</p></article>
+<article><b>◎ Referral & activity</b><p>Referrer ID, referral counts, commission/bonus records, review rating and feedback, and some administrator activity logs.</p></article>
+<article><b>⌁ Session state</b><p>Temporary interaction steps and session data used while completing bot workflows.</p></article>
+</div><p class="muted">This list reflects the supplied handler file. Other modules may collect or process additional information.</p></section>
+<section id="use"><small>04 / PURPOSE & ACCESS</small><h2>How information is used</h2>
+<ul><li>Create and display user profiles and account activity.</li><li>Calculate order amounts, wallet balances, fees, referral credits and withdrawals.</li><li>Review order details and payment proofs; update order and withdrawal statuses.</li><li>Respond to support tickets, retain ticket conversations and resolve issues.</li><li>Calculate referral statistics, display leaderboards and collect reviews.</li><li>Maintain administrative records and review account or transaction activity.</li></ul>
+<div class="callout"><b>Administrator access</b><p>The code includes administrator tools to view user records, orders, withdrawals, support tickets, reviews and activity logs. Some submitted information is sent to the configured administrator account for review.</p></div>
+<p>The code also posts completed payment/withdrawal notices to a configured Telegram channel. Leaderboards can display users' names, cumulative sold amounts and referral counts.</p></section>
+<section id="transactions"><small>05 / BOT WORKFLOWS</small><h2>Transaction & wallet information</h2>
+<h3>Manual review</h3><p>The welcome message says transactions are manually checked. Orders can pass through verification, payout selection, payment and completed/rejected statuses.</p>
+<h3>Fees</h3><p>The supplied code displays a fixed ৳5 fee for payment methods other than mobile recharge. Recharge is shown with no fee. Check the amount preview before confirming.</p>
+<h3>Wallet withdrawal threshold</h3><p>The wallet-withdrawal flow requires a minimum wallet balance of ৳50.</p>
+<h3>Rounding adjustment</h3><p>The code applies a round-to-nearest-ten calculation and records a wallet adjustment where applicable. Review the displayed net amount and adjustment.</p>
+<h3>Three-hour fallback</h3><p>For an order approved while waiting for payout details, the code can credit the order's BDT total to the bot wallet if payout details are not provided within three hours of approval.</p>
+<p class="muted">Exchange rates, order limits, daily limits and available payout methods can be configured by administrators; current values are not fixed in this file.</p></section>
+<section id="rules"><small>06 / USER CONDUCT</small><h2>User Rules</h2>
+<ul><li>Provide accurate information and use payment details you own or are authorised to use.</li><li>Check the order amount, displayed rate, fee, payout method and destination before submitting or confirming a request.</li><li>Submit genuine, readable and relevant transaction proofs. Do not reuse another person's proof or submit altered evidence.</li><li>Do not attempt duplicate, deceptive, abusive or unauthorised activity, or interfere with the bot or support process.</li><li>Use support tickets for order/payment issues and provide only information needed to investigate.</li><li>Never share passwords, OTPs, private keys, seed phrases or authentication secrets.</li><li>Do not use referral links or rewards for impersonation, spam, manipulation or misleading claims.</li><li>Keep your order ID and relevant confirmations for your records.</li></ul>
+<div class="callout warn"><b>Access restrictions</b><p>The code supports administrator bans. It does not define a complete appeal process; add a clear contact and review procedure before publication.</p></div></section>
+<section id="support"><small>07 / HELP & DATA REQUESTS</small><h2>Support, corrections & deletion requests</h2>
+<p>Use the bot's Help & Support feature for order-related issues. For personal-information questions, correction or deletion requests, contact:</p>
+<div class="contact"><small>OFFICIAL CONTACT</small><b>[ADD SUPPORT USERNAME / EMAIL]</b><span>Replace this placeholder before publication.</span></div>
+<p>The supplied handler code does not establish a user-facing data export/deletion feature or a defined retention period. It also does not specify all database backups, hosting locations, third-party processors or security controls. The operator must confirm and publish an accurate retention/deletion process.</p></section>
+<section class="legal"><small>08 / LEGAL & COMPLIANCE</small><h2>Legal notice</h2><p>This is an informational draft based on code inspection, not legal advice and not a statement that any service or transaction is authorised. The operator must independently verify applicable laws, regulatory requirements, platform terms and restrictions before offering or continuing a service.</p></section>
+</main>
+<footer><b class="footmark">DR</b><strong>DR SELL BOT</strong><p>Privacy & User Rules · [ADD EFFECTIVE DATE]</p><small>Replace bracketed placeholders and verify this notice against the complete live system before publication.</small></footer>
+</body></html>
